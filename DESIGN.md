@@ -1,5 +1,5 @@
 ---
-name: PDF Spojka
+name: PDF Merge
 description: A calm, verifiably private browser utility for merging PDFs.
 colors:
   canvas: "oklch(97.7% 0.008 265)"
@@ -85,13 +85,13 @@ components:
     padding: "30px"
 ---
 
-# Design System: PDF Spojka
+# Design System: PDF Merge
 
 ## Overview
 
 **Creative North Star: "The Honest Workbench"**
 
-PDF Spojka is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of `tax-calcs`, the local-first confidence of `zp-forms`, and the cool neutral palette of `kg-3dpm`. The interface should feel immediately familiar to someone who only needs the tool once, while remaining exact enough for sensitive documents.
+PDF Merge is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of `tax-calcs`, the local-first confidence of `zp-forms`, and the cool neutral palette of `kg-3dpm`. The interface should feel immediately familiar to someone who only needs the tool once, while remaining exact enough for sensitive documents.
 
 The product rejects ad-heavy PDF upload sites, glossy SaaS landing-page clichés, gradients, glassmorphism, dark neon tool aesthetics, vague promises that uploaded documents will be deleted later, and card-heavy layouts that turn one task into a dashboard.
 

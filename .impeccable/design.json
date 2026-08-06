@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-08-06T10:57:01.4409027+02:00",
-  "title": "Design System: PDF Spojka",
+  "title": "Design System: PDF Merge",
   "extensions": {
     "colorMeta": {
       "canvas": { "role": "neutral", "displayName": "Cool Paper", "canonical": "oklch(97.7% 0.008 265)", "tonalRamp": ["oklch(15% 0.008 265)", "oklch(27% 0.008 265)", "oklch(39% 0.008 265)", "oklch(51% 0.008 265)", "oklch(63% 0.008 265)", "oklch(75% 0.008 265)", "oklch(87% 0.008 265)", "oklch(97.7% 0.008 265)"] },
@@ -86,7 +86,7 @@
   ],
   "narrative": {
     "northStar": "The Honest Workbench",
-    "overview": "PDF Spojka is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of tax-calcs, the local-first confidence of zp-forms, and the cool neutral palette of kg-3dpm.",
+    "overview": "PDF Merge is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of tax-calcs, the local-first confidence of zp-forms, and the cool neutral palette of kg-3dpm.",
     "keyCharacteristics": ["Restrained light palette with one blue-violet action color.", "Strong task hierarchy and compact explanatory copy.", "Familiar controls with visible keyboard equivalents.", "Privacy proof placed directly below the workflow.", "State motion only, never decorative choreography."],
     "rules": [
       { "name": "The One Voice Rule", "body": "Workbench Indigo is limited to actions and current state. It never becomes decoration.", "section": "colors" },

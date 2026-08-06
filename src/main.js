@@ -11,7 +11,7 @@ import {
 
 const copy = {
   sk: {
-    documentTitle: "PDF Spojka – súkromné spájanie PDF",
+    documentTitle: "PDF Merge – súkromné spájanie PDF",
     description: "Spojte PDF priamo v prehliadači. Súbory nikdy neopustia vaše zariadenie.",
     skip: "Preskočiť na spájanie",
     localState: "Iba vo vašom prehliadači",
@@ -69,7 +69,7 @@ const copy = {
     filePosition: (position, total) => `Súbor ${position} z ${total}`,
   },
   en: {
-    documentTitle: "PDF Spojka – private PDF merger",
+    documentTitle: "PDF Merge – private PDF merger",
     description: "Merge PDFs directly in your browser. Files never leave your device.",
     skip: "Skip to merger",
     localState: "Only in your browser",

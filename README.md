@@ -1,8 +1,8 @@
-# PDF Merge
+# PDF Tools
 
 A bilingual Slovak and English PDF merger that runs entirely in the browser. Files are never uploaded.
 
-Live app: [kamko.github.io/pdf-merge](https://kamko.github.io/pdf-merge/)
+Live app: [kamko.github.io/pdf-tools](https://kamko.github.io/pdf-tools/)
 
 ## What it does
 

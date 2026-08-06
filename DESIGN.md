@@ -1,5 +1,5 @@
 ---
-name: PDF Merge
+name: PDF Tools
 description: A calm, verifiably private browser utility for merging PDFs.
 colors:
   canvas: "oklch(97.7% 0.008 265)"
@@ -85,13 +85,13 @@ components:
     padding: "30px"
 ---
 
-# Design System: PDF Merge
+# Design System: PDF Tools
 
 ## Overview
 
 **Creative North Star: "The Honest Workbench"**
 
-PDF Merge is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of `tax-calcs`, the local-first confidence of `zp-forms`, and the cool neutral palette of `kg-3dpm`. The interface should feel immediately familiar to someone who only needs the tool once, while remaining exact enough for sensitive documents.
+PDF Tools is a quiet, sharply organized suite of focused browser utilities. The first tool is PDF Join, with future tools exposed through a restrained tab bar. It borrows the restrained precision of `tax-calcs`, the local-first confidence of `zp-forms`, and the cool neutral palette of `kg-3dpm`.
 
 The product rejects ad-heavy PDF upload sites, glossy SaaS landing-page clichés, gradients, glassmorphism, dark neon tool aesthetics, vague promises that uploaded documents will be deleted later, and card-heavy layouts that turn one task into a dashboard.
 
@@ -194,7 +194,7 @@ The system is flat by default and establishes structure through tonal layers and
 
 ### Navigation
 
-The top bar contains only the product mark, a verified-local status, and the bilingual switch. On narrow screens the local status collapses to its lock icon; the language control remains fully visible.
+The top bar contains only the product mark, a verified-local status, and the bilingual switch. A horizontal tool tab bar sits directly below it; PDF Join is the first active tab, while planned tools are visibly unavailable. On narrow screens the local status collapses to its lock icon and the tabs scroll horizontally.
 
 ### Persistent Drop Zone
 

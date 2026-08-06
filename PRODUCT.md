@@ -6,11 +6,11 @@ product
 
 ## Users
 
-People who occasionally need to combine several PDF documents and do not want to entrust private files to an opaque upload service. The tool serves Slovak and English speakers equally, on desktop and mobile, without an account or prior setup.
+People who occasionally need to work with PDF documents and do not want to entrust private files to an opaque upload service. The suite serves Slovak and English speakers equally, on desktop and mobile, without an account or prior setup.
 
 ## Product Purpose
 
-Merge PDF files entirely inside the browser. Users add files, inspect their order, rearrange or remove them, create one PDF, and download it. Source files never leave the device. After a successful download the queue is cleared and application references are released. Success means the common task is faster than a conventional upload service while the privacy claim remains directly verifiable.
+Provide focused PDF tools that run entirely inside the browser. The first tool, PDF Join, lets users add files, inspect their order, rearrange or remove them, create one PDF, and download it. Source files never leave the device. After a successful download the queue is cleared and application references are released. Success means each common task is faster than a conventional upload service while the privacy claim remains directly verifiable.
 
 ## Brand Personality
 
@@ -23,7 +23,7 @@ Ad-heavy PDF upload sites, glossy SaaS landing-page clichés, gradients, glassmo
 ## Design Principles
 
 1. Eliminate the trust problem: do not upload files at all, and make that fact verifiable.
-2. Put the merge workflow first: adding, ordering, and downloading must remain obvious at every stage.
+2. Put the active tool first: its inputs, workflow, and download action must remain obvious at every stage.
 3. Explain privacy beside the action it protects, using concrete browser behavior instead of legalistic reassurance.
 4. Use familiar controls with keyboard equivalents, reversible removal, and clear error recovery.
 5. Treat Slovak and English as equal product languages, with concise copy in both.

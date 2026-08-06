@@ -11,8 +11,12 @@ import {
 
 const copy = {
   sk: {
-    documentTitle: "PDF Merge – súkromné spájanie PDF",
-    description: "Spojte PDF priamo v prehliadači. Súbory nikdy neopustia vaše zariadenie.",
+    documentTitle: "PDF Tools – súkromné PDF nástroje",
+    description: "Súkromné PDF nástroje priamo v prehliadači. Súbory nikdy neopustia vaše zariadenie.",
+    joinTab: "Spojiť PDF",
+    splitTab: "Rozdeliť PDF",
+    compressTab: "Komprimovať PDF",
+    soon: "čoskoro",
     skip: "Preskočiť na spájanie",
     localState: "Iba vo vašom prehliadači",
     eyebrow: "Bez uploadu. Bez servera.",
@@ -69,8 +73,12 @@ const copy = {
     filePosition: (position, total) => `Súbor ${position} z ${total}`,
   },
   en: {
-    documentTitle: "PDF Merge – private PDF merger",
-    description: "Merge PDFs directly in your browser. Files never leave your device.",
+    documentTitle: "PDF Tools – private browser PDF tools",
+    description: "Private PDF tools that run directly in your browser. Files never leave your device.",
+    joinTab: "Join PDF",
+    splitTab: "Split PDF",
+    compressTab: "Compress PDF",
+    soon: "soon",
     skip: "Skip to merger",
     localState: "Only in your browser",
     eyebrow: "No upload. No server.",

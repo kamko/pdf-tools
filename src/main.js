@@ -1,3 +1,4 @@
+import "@fontsource-variable/manrope/wght.css";
 import "./styles.css";
 import {
   formatBytes,
@@ -10,6 +11,8 @@ import {
 
 const copy = {
   sk: {
+    documentTitle: "PDF Spojka – súkromné spájanie PDF",
+    description: "Spojte PDF priamo v prehliadači. Súbory nikdy neopustia vaše zariadenie.",
     skip: "Preskočiť na spájanie",
     localState: "Iba vo vašom prehliadači",
     eyebrow: "Bez uploadu. Bez servera.",
@@ -66,6 +69,8 @@ const copy = {
     filePosition: (position, total) => `Súbor ${position} z ${total}`,
   },
   en: {
+    documentTitle: "PDF Spojka – private PDF merger",
+    description: "Merge PDFs directly in your browser. Files never leave your device.",
     skip: "Skip to merger",
     localState: "Only in your browser",
     eyebrow: "No upload. No server.",
@@ -174,6 +179,8 @@ function setLanguage(next) {
   const previousDefault = t("outputDefault");
   language = next;
   document.documentElement.lang = language;
+  document.title = t("documentTitle");
+  document.querySelector('meta[name="description"]').content = t("description");
   document.querySelectorAll("[data-language]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   });

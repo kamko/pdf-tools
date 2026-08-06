@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-08-06T10:57:01.4409027+02:00",
-  "title": "Design System: PDF Local",
+  "title": "Design System: PDF Spojka",
   "extensions": {
     "colorMeta": {
       "canvas": { "role": "neutral", "displayName": "Cool Paper", "canonical": "oklch(97.7% 0.008 265)", "tonalRamp": ["oklch(15% 0.008 265)", "oklch(27% 0.008 265)", "oklch(39% 0.008 265)", "oklch(51% 0.008 265)", "oklch(63% 0.008 265)", "oklch(75% 0.008 265)", "oklch(87% 0.008 265)", "oklch(97.7% 0.008 265)"] },
@@ -41,7 +41,7 @@
       "refersTo": "button-primary",
       "description": "The single strong action used for file selection and merge.",
       "html": "<button class=\"ds-btn-primary\">Merge and download</button>",
-      "css": ".ds-btn-primary { min-height:44px; border:1px solid oklch(48% 0.17 276); border-radius:7px; background:oklch(48% 0.17 276); color:oklch(98% 0.008 276); padding:0 16px; font:700 .82rem system-ui,sans-serif; transition:background 170ms cubic-bezier(.22,1,.36,1),transform 170ms cubic-bezier(.22,1,.36,1); } .ds-btn-primary:hover { background:oklch(41% 0.17 276); transform:translateY(-1px); } .ds-btn-primary:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); outline-offset:2px; }"
+      "css": ".ds-btn-primary { min-height:44px; border:1px solid oklch(48% 0.17 276); border-radius:7px; background:oklch(48% 0.17 276); color:oklch(98% 0.008 276); padding:0 16px; font:700 .82rem 'Manrope Variable',system-ui,sans-serif; transition:background 170ms cubic-bezier(.22,1,.36,1),transform 170ms cubic-bezier(.22,1,.36,1); } .ds-btn-primary:hover { background:oklch(41% 0.17 276); transform:translateY(-1px); } .ds-btn-primary:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); outline-offset:2px; }"
     },
     {
       "name": "Secondary Button",
@@ -49,7 +49,7 @@
       "refersTo": "button-secondary",
       "description": "Quiet utility action for adding more files.",
       "html": "<button class=\"ds-btn-secondary\">Add PDFs</button>",
-      "css": ".ds-btn-secondary { min-height:44px; border:1px solid oklch(87% 0.014 265); border-radius:7px; background:oklch(99.5% 0.003 265); color:oklch(21% 0.027 265); padding:0 16px; font:700 .82rem system-ui,sans-serif; } .ds-btn-secondary:hover { border-color:oklch(73% 0.028 265); background:oklch(95.5% 0.012 265); } .ds-btn-secondary:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); outline-offset:2px; }"
+      "css": ".ds-btn-secondary { min-height:44px; border:1px solid oklch(87% 0.014 265); border-radius:7px; background:oklch(99.5% 0.003 265); color:oklch(21% 0.027 265); padding:0 16px; font:700 .82rem 'Manrope Variable',system-ui,sans-serif; } .ds-btn-secondary:hover { border-color:oklch(73% 0.028 265); background:oklch(95.5% 0.012 265); } .ds-btn-secondary:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); outline-offset:2px; }"
     },
     {
       "name": "Output Input",
@@ -57,7 +57,7 @@
       "refersTo": "input",
       "description": "Compact file-name input for the merged document.",
       "html": "<label class=\"ds-field\"><span>Output name</span><input value=\"merged.pdf\"></label>",
-      "css": ".ds-field { display:grid; gap:7px; color:oklch(48% 0.025 265); font:600 .72rem system-ui,sans-serif; } .ds-field input { min-height:44px; border:1px solid oklch(87% 0.014 265); border-radius:7px; background:oklch(99.5% 0.003 265); color:oklch(21% 0.027 265); padding:0 12px; font:600 .8rem system-ui,sans-serif; } .ds-field input:focus-visible { outline:3px solid oklch(61% 0.15 276 / .2); border-color:oklch(61% 0.15 276); }"
+      "css": ".ds-field { display:grid; gap:7px; color:oklch(48% 0.025 265); font:600 .72rem 'Manrope Variable',system-ui,sans-serif; } .ds-field input { min-height:44px; border:1px solid oklch(87% 0.014 265); border-radius:7px; background:oklch(99.5% 0.003 265); color:oklch(21% 0.027 265); padding:0 12px; font:600 .8rem 'Manrope Variable',system-ui,sans-serif; } .ds-field input:focus-visible { outline:3px solid oklch(61% 0.15 276 / .2); border-color:oklch(61% 0.15 276); }"
     },
     {
       "name": "Language Switch",
@@ -65,15 +65,15 @@
       "refersTo": "language-switch",
       "description": "Persistent equal-weight Slovak and English selection.",
       "html": "<div class=\"ds-lang\"><button aria-pressed=\"true\">SK</button><button aria-pressed=\"false\">EN</button></div>",
-      "css": ".ds-lang { display:inline-grid; grid-template-columns:1fr 1fr; padding:3px; border:1px solid oklch(87% 0.014 265); border-radius:10px; background:oklch(95.5% 0.012 265); } .ds-lang button { min-width:42px; min-height:34px; border:0; border-radius:7px; background:transparent; color:oklch(48% 0.025 265); font:700 .72rem system-ui,sans-serif; } .ds-lang button[aria-pressed=true] { background:oklch(99.5% 0.003 265); color:oklch(21% 0.027 265); } .ds-lang button:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); }"
+      "css": ".ds-lang { display:inline-grid; grid-template-columns:1fr 1fr; padding:3px; border:1px solid oklch(87% 0.014 265); border-radius:10px; background:oklch(95.5% 0.012 265); } .ds-lang button { min-width:42px; min-height:34px; border:0; border-radius:7px; background:transparent; color:oklch(48% 0.025 265); font:700 .72rem 'Manrope Variable',system-ui,sans-serif; } .ds-lang button[aria-pressed=true] { background:oklch(99.5% 0.003 265); color:oklch(21% 0.027 265); } .ds-lang button:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); }"
     },
     {
       "name": "Drop Zone",
       "kind": "custom",
       "refersTo": "drop-zone",
-      "description": "A persistent acquisition surface that compresses above the list after the first file.",
+      "description": "A persistent 138px acquisition surface that remains clearly droppable above the list.",
       "html": "<div class=\"ds-drop\"><strong>Add more PDFs</strong><span>Drop them here or choose them from your device</span><button>Add PDFs</button></div>",
-      "css": ".ds-drop { min-height:88px; display:grid; grid-template-columns:42px minmax(0,1fr) auto; align-items:center; gap:14px; border:1.5px dashed oklch(73% 0.028 265); border-radius:13px; background:oklch(97.7% 0.008 265); color:oklch(21% 0.027 265); padding:14px 16px; font-family:system-ui,sans-serif; } .ds-drop span { color:oklch(48% 0.025 265); font-size:.72rem; } .ds-drop button { min-height:44px; border:0; border-radius:7px; background:oklch(48% 0.17 276); color:oklch(98% 0.008 276); padding:0 16px; font-weight:700; } .ds-drop:focus-within { border-color:oklch(48% 0.17 276); background:oklch(94.5% 0.038 276); }"
+      "css": ".ds-drop { min-height:138px; display:grid; grid-template-columns:50px minmax(0,1fr) auto; align-items:center; gap:18px; border:1.5px dashed oklch(73% 0.028 265); border-radius:13px; background:oklch(97.7% 0.008 265); color:oklch(21% 0.027 265); padding:24px; font-family:'Manrope Variable',system-ui,sans-serif; } .ds-drop span { color:oklch(48% 0.025 265); font-size:.8rem; } .ds-drop button { min-height:44px; border:0; border-radius:7px; background:oklch(48% 0.17 276); color:oklch(98% 0.008 276); padding:0 16px; font-weight:700; } .ds-drop:focus-within { border-color:oklch(48% 0.17 276); background:oklch(94.5% 0.038 276); }"
     },
     {
       "name": "PDF File Row",
@@ -81,12 +81,12 @@
       "refersTo": "file-row",
       "description": "Order-aware row with file identity and accessible movement actions.",
       "html": "<div class=\"ds-file\"><b>1</b><span><strong>contract.pdf</strong><small>4 pages · 820 KB</small></span><button aria-label=\"Move up\">↑</button><button aria-label=\"Remove\">×</button></div>",
-      "css": ".ds-file { min-height:72px; display:grid; grid-template-columns:42px minmax(0,1fr) 36px 36px; align-items:center; gap:12px; border:1px solid oklch(87% 0.014 265); border-radius:13px; background:oklch(99.5% 0.003 265); padding:11px; color:oklch(21% 0.027 265); font-family:system-ui,sans-serif; } .ds-file>b { display:grid; width:42px; height:42px; place-items:center; border-radius:10px; background:oklch(94.5% 0.038 276); color:oklch(48% 0.17 276); } .ds-file span>* { display:block; } .ds-file small { margin-top:4px; color:oklch(48% 0.025 265); } .ds-file button { width:36px; height:36px; border:0; border-radius:7px; background:transparent; color:oklch(48% 0.025 265); } .ds-file button:hover { background:oklch(95.5% 0.012 265); color:oklch(21% 0.027 265); } .ds-file button:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); }"
+      "css": ".ds-file { min-height:72px; display:grid; grid-template-columns:42px minmax(0,1fr) 36px 36px; align-items:center; gap:12px; border:1px solid oklch(87% 0.014 265); border-radius:13px; background:oklch(99.5% 0.003 265); padding:11px; color:oklch(21% 0.027 265); font-family:'Manrope Variable',system-ui,sans-serif; } .ds-file>b { display:grid; width:42px; height:42px; place-items:center; border-radius:10px; background:oklch(94.5% 0.038 276); color:oklch(48% 0.17 276); } .ds-file span>* { display:block; } .ds-file small { margin-top:4px; color:oklch(48% 0.025 265); } .ds-file button { width:36px; height:36px; border:0; border-radius:7px; background:transparent; color:oklch(48% 0.025 265); } .ds-file button:hover { background:oklch(95.5% 0.012 265); color:oklch(21% 0.027 265); } .ds-file button:focus-visible { outline:3px solid oklch(61% 0.15 276 / .32); }"
     }
   ],
   "narrative": {
     "northStar": "The Honest Workbench",
-    "overview": "PDF Local is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of tax-calcs, the local-first confidence of zp-forms, and the cool neutral palette of kg-3dpm.",
+    "overview": "PDF Spojka is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of tax-calcs, the local-first confidence of zp-forms, and the cool neutral palette of kg-3dpm.",
     "keyCharacteristics": ["Restrained light palette with one blue-violet action color.", "Strong task hierarchy and compact explanatory copy.", "Familiar controls with visible keyboard equivalents.", "Privacy proof placed directly below the workflow.", "State motion only, never decorative choreography."],
     "rules": [
       { "name": "The One Voice Rule", "body": "Workbench Indigo is limited to actions and current state. It never becomes decoration.", "section": "colors" },

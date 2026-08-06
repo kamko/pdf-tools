@@ -1,5 +1,5 @@
 ---
-name: PDF Local
+name: PDF Spojka
 description: A calm, verifiably private browser utility for merging PDFs.
 colors:
   canvas: "oklch(97.7% 0.008 265)"
@@ -20,30 +20,30 @@ colors:
   focus: "oklch(61% 0.15 276)"
 typography:
   display:
-    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+    fontFamily: "Manrope Variable, system-ui, sans-serif"
     fontSize: "3rem"
     fontWeight: 700
     lineHeight: 1.04
     letterSpacing: "-0.045em"
   headline:
-    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+    fontFamily: "Manrope Variable, system-ui, sans-serif"
     fontSize: "1.3rem"
     fontWeight: 700
     lineHeight: 1.25
     letterSpacing: "-0.02em"
   title:
-    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+    fontFamily: "Manrope Variable, system-ui, sans-serif"
     fontSize: "1.14rem"
     fontWeight: 700
     lineHeight: 1.25
     letterSpacing: "-0.02em"
   body:
-    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+    fontFamily: "Manrope Variable, system-ui, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.5
   label:
-    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+    fontFamily: "Manrope Variable, system-ui, sans-serif"
     fontSize: "0.72rem"
     fontWeight: 700
     lineHeight: 1.4
@@ -85,13 +85,13 @@ components:
     padding: "30px"
 ---
 
-# Design System: PDF Local
+# Design System: PDF Spojka
 
 ## Overview
 
 **Creative North Star: "The Honest Workbench"**
 
-PDF Local is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of `tax-calcs`, the local-first confidence of `zp-forms`, and the cool neutral palette of `kg-3dpm`. The interface should feel immediately familiar to someone who only needs the tool once, while remaining exact enough for sensitive documents.
+PDF Spojka is a quiet, sharply organized utility that exposes one clear task and the evidence behind its privacy claim. It borrows the restrained precision of `tax-calcs`, the local-first confidence of `zp-forms`, and the cool neutral palette of `kg-3dpm`. The interface should feel immediately familiar to someone who only needs the tool once, while remaining exact enough for sensitive documents.
 
 The product rejects ad-heavy PDF upload sites, glossy SaaS landing-page clichés, gradients, glassmorphism, dark neon tool aesthetics, vague promises that uploaded documents will be deleted later, and card-heavy layouts that turn one task into a dashboard.
 
@@ -134,8 +134,8 @@ The palette uses cool, paper-like neutrals and a single ink-blue action voice. G
 
 ## Typography
 
-**Display Font:** Native system sans stack
-**Body Font:** Native system sans stack
+**Display Font:** Self-hosted Manrope Variable with Latin Extended support
+**Body Font:** Self-hosted Manrope Variable with Latin Extended support
 
 **Character:** One practical sans family carries the entire tool. Weight and spacing create hierarchy without introducing a display personality that competes with the task.
 
@@ -198,7 +198,7 @@ The top bar contains only the product mark, a verified-local status, and the bil
 
 ### Persistent Drop Zone
 
-The drop target never disappears. It starts as the primary empty state, then compresses above the file list and changes its copy to "Add more PDFs". Users may drop additional documents onto either the compact target or the existing file list.
+The drop target never disappears. It starts as the primary empty state, then remains a clearly droppable 138px work surface above the file list and changes its copy to "Add more PDFs". Users may drop additional documents onto either the target or the existing file list.
 
 ### PDF File Row
 

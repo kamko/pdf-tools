@@ -1,8 +1,8 @@
-# PDF Local
+# PDF Spojka
 
 A bilingual Slovak and English PDF merger that runs entirely in the browser. Files are never uploaded.
 
-Live app: [kamko.github.io/pdf-local](https://kamko.github.io/pdf-local/)
+Live app: [kamko.github.io/pdf-spojka](https://kamko.github.io/pdf-spojka/)
 
 ## What it does
 

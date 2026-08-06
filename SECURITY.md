@@ -2,7 +2,7 @@
 
 ## Privacy boundary
 
-PDF Local is a static client-side application. It has no backend, upload endpoint, analytics, remote fonts, or persistent document storage. The browser Content Security Policy blocks network connection APIs with `connect-src 'none'`.
+PDF Spojka is a static client-side application. It has no backend, upload endpoint, analytics, remote fonts, or persistent document storage. The browser Content Security Policy blocks network connection APIs with `connect-src 'none'`.
 
 After a successful download or an explicit clear action, the application removes its references to source files and revokes generated object URLs. The browser controls the exact timing of memory reclamation.
 

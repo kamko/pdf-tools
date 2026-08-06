@@ -1,6 +1,6 @@
 # Privacy
 
-PDF Local processes documents entirely inside the browser tab.
+PDF Spojka processes documents entirely inside the browser tab.
 
 - No PDF is uploaded to a server.
 - There is no application backend or API.

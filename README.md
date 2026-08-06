@@ -2,6 +2,8 @@
 
 A bilingual Slovak and English PDF merger that runs entirely in the browser. Files are never uploaded.
 
+Live app: [kamko.github.io/pdf-local](https://kamko.github.io/pdf-local/)
+
 ## What it does
 
 - Drag and drop multiple PDF files

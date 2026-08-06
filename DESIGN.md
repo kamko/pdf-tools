@@ -20,34 +20,34 @@ colors:
   focus: "oklch(61% 0.15 276)"
 typography:
   display:
-    fontFamily: "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
     fontSize: "3rem"
-    fontWeight: 760
+    fontWeight: 700
     lineHeight: 1.04
-    letterSpacing: "-0.055em"
+    letterSpacing: "-0.045em"
   headline:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
     fontSize: "1.3rem"
-    fontWeight: 750
+    fontWeight: 700
     lineHeight: 1.25
     letterSpacing: "-0.02em"
   title:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
     fontSize: "1.14rem"
-    fontWeight: 750
+    fontWeight: 700
     lineHeight: 1.25
     letterSpacing: "-0.02em"
   body:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.5
   label:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
     fontSize: "0.72rem"
-    fontWeight: 800
+    fontWeight: 700
     lineHeight: 1.4
-    letterSpacing: "0.075em"
+    letterSpacing: "0.065em"
 rounded:
   sm: "7px"
   md: "13px"
@@ -134,18 +134,18 @@ The palette uses cool, paper-like neutrals and a single ink-blue action voice. G
 
 ## Typography
 
-**Display Font:** Inter with the native system sans stack
-**Body Font:** Inter with the native system sans stack
+**Display Font:** Native system sans stack
+**Body Font:** Native system sans stack
 
 **Character:** One practical sans family carries the entire tool. Weight and spacing create hierarchy without introducing a display personality that competes with the task.
 
 ### Hierarchy
 
-- **Display** (760, 3rem, 1.04): The single page promise. On small screens it steps down to 2.05rem.
-- **Headline** (750, 1.3rem, 1.25): Privacy proof and major support sections.
-- **Title** (750, 1.14rem, 1.25): Workflow column titles.
+- **Display** (700, 3rem, 1.04): The single page promise. On small screens it steps down to 2.05rem.
+- **Headline** (700, 1.3rem, 1.25): Privacy proof and major support sections.
+- **Title** (700, 1.14rem, 1.25): Workflow column titles.
 - **Body** (400, 1rem, 1.5): Instructions and explanations, capped near 66 characters where possible.
-- **Label** (800, 0.72rem, 0.075em, uppercase): Eyebrows, steps, and compact structural markers.
+- **Label** (700, 0.72rem, 0.065em, uppercase): Eyebrows, steps, and compact structural markers.
 
 ### Named Rules
 
@@ -196,6 +196,10 @@ The system is flat by default and establishes structure through tonal layers and
 
 The top bar contains only the product mark, a verified-local status, and the bilingual switch. On narrow screens the local status collapses to its lock icon; the language control remains fully visible.
 
+### Persistent Drop Zone
+
+The drop target never disappears. It starts as the primary empty state, then compresses above the file list and changes its copy to "Add more PDFs". Users may drop additional documents onto either the compact target or the existing file list.
+
 ### PDF File Row
 
 Each row exposes order, file identity, page count, size, drag affordance, keyboard move controls, and remove. Reordering never relies on drag alone. Invalid or password-protected files remain in place with an explicit red state so users can identify and remove the problem.
@@ -207,6 +211,7 @@ Each row exposes order, file identity, page count, size, drag affordance, keyboa
 - **Do** keep the merge workflow visible without scrolling on a typical desktop viewport.
 - **Do** use the 44px minimum target for every primary or mobile interaction.
 - **Do** pair drag-and-drop with visible move-up and move-down buttons.
+- **Do** keep the compact add-more drop target visible after every file selection.
 - **Do** state the exact browser boundary when describing deletion and memory cleanup.
 - **Do** preserve the same information hierarchy in Slovak and English.
 

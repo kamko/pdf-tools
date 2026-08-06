@@ -52,10 +52,6 @@
               <p class="step-label"><span>01</span> <span data-i18n="stepFiles">Súbory a poradie</span></p>
               <h2 id="workspace-title" data-i18n="queueTitle">PDF na spojenie</h2>
             </div>
-            <button class="button button-secondary add-more" id="addMore" type="button" hidden>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
-              <span data-i18n="addMore">Pridať PDF</span>
-            </button>
           </div>
 
           <input id="fileInput" type="file" accept="application/pdf,.pdf" multiple hidden />
@@ -64,8 +60,10 @@
             <div class="drop-icon" aria-hidden="true">
               <svg viewBox="0 0 32 32"><path d="M9 4h10l6 6v18H9z"/><path d="M19 4v6h6M16 14v9M12.5 17.5 16 14l3.5 3.5"/></svg>
             </div>
-            <p class="drop-title" data-i18n="dropTitle">Presuňte sem PDF súbory</p>
-            <p class="drop-copy" id="drop-help" data-i18n="dropCopy">alebo ich vyberte zo zariadenia</p>
+            <div class="drop-text">
+              <p class="drop-title" data-i18n="dropTitle">Presuňte sem PDF súbory</p>
+              <p class="drop-copy" id="drop-help" data-i18n="dropCopy">alebo ich vyberte zo zariadenia</p>
+            </div>
             <button class="button button-primary choose-files" id="chooseFiles" type="button" data-i18n="chooseFiles">
               Vybrať PDF
             </button>

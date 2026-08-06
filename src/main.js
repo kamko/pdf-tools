@@ -17,10 +17,12 @@ const copy = {
     lede: "Pridajte súbory, zoraďte ich a stiahnite výsledok. Celé spracovanie prebehne lokálne na vašom zariadení.",
     stepFiles: "Súbory a poradie",
     queueTitle: "PDF na spojenie",
-    addMore: "Pridať PDF",
     dropTitle: "Presuňte sem PDF súbory",
     dropCopy: "alebo ich vyberte zo zariadenia",
+    dropMoreTitle: "Pridajte ďalšie PDF",
+    dropMoreCopy: "Presuňte ich sem alebo ich vyberte zo zariadenia",
     chooseFiles: "Vybrať PDF",
+    addMore: "Pridať PDF",
     dropFootnote: "Súbory zostávajú vo vašom prehliadači",
     stepMerge: "Spojiť a stiahnuť",
     mergeTitle: "Výsledný súbor",
@@ -54,6 +56,7 @@ const copy = {
     moveUp: "Posunúť vyššie",
     moveDown: "Posunúť nižšie",
     remove: "Odstrániť",
+    dragHandle: "Potiahnutím zmeniť poradie",
     mergeProgress: (done, total) => `Spájam ${done} z ${total}…`,
     mergeDone: "Hotovo. Súbor bol stiahnutý a fronta vyčistená.",
     mergeError: "PDF sa nepodarilo spojiť. Skontrolujte poškodené alebo heslom chránené súbory.",
@@ -70,10 +73,12 @@ const copy = {
     lede: "Add files, arrange them, and download the result. All processing happens locally on your device.",
     stepFiles: "Files and order",
     queueTitle: "PDFs to merge",
-    addMore: "Add PDFs",
     dropTitle: "Drop PDF files here",
     dropCopy: "or choose them from your device",
+    dropMoreTitle: "Add more PDFs",
+    dropMoreCopy: "Drop them here or choose them from your device",
     chooseFiles: "Choose PDFs",
+    addMore: "Add PDFs",
     dropFootnote: "Files stay inside your browser",
     stepMerge: "Merge and download",
     mergeTitle: "Output file",
@@ -107,6 +112,7 @@ const copy = {
     moveUp: "Move up",
     moveDown: "Move down",
     remove: "Remove",
+    dragHandle: "Drag to reorder",
     mergeProgress: (done, total) => `Merging ${done} of ${total}…`,
     mergeDone: "Done. The file was downloaded and the queue was cleared.",
     mergeError: "The PDFs could not be merged. Check for damaged or password-protected files.",
@@ -118,7 +124,6 @@ const copy = {
 };
 
 const elements = {
-  addMore: document.querySelector("#addMore"),
   chooseFiles: document.querySelector("#chooseFiles"),
   clearButton: document.querySelector("#clearButton"),
   dropZone: document.querySelector("#dropZone"),
@@ -201,9 +206,11 @@ function updateSummary() {
 
 function render() {
   const hasFiles = items.length > 0;
-  elements.dropZone.hidden = hasFiles;
+  elements.dropZone.classList.toggle("has-files", hasFiles);
+  elements.dropZone.querySelector("[data-i18n='dropTitle']").textContent = t(hasFiles ? "dropMoreTitle" : "dropTitle");
+  elements.dropZone.querySelector("[data-i18n='dropCopy']").textContent = t(hasFiles ? "dropMoreCopy" : "dropCopy");
+  elements.chooseFiles.textContent = t(hasFiles ? "addMore" : "chooseFiles");
   elements.fileList.hidden = !hasFiles;
-  elements.addMore.hidden = !hasFiles;
 
   elements.fileList.innerHTML = items.map((item, index) => {
     const meta = item.status === "loading"
@@ -213,7 +220,7 @@ function render() {
         : `${t("page", item.pages)} · ${formatBytes(item.file.size, language)}`;
     return `
       <li class="file-row${item.status === "error" ? " has-error" : ""}" draggable="true" data-id="${item.id}" aria-label="${t("filePosition", index + 1, items.length)}">
-        <span class="drag-handle" title="Drag to reorder">${icon("handle")}</span>
+        <span class="drag-handle" title="${t("dragHandle")}">${icon("handle")}</span>
         <span class="file-icon">${icon("file")}<b>${index + 1}</b></span>
         <span class="file-copy"><strong title="${escapeHtml(item.file.name)}">${escapeHtml(item.file.name)}</strong><small>${meta}</small></span>
         <span class="file-actions">
@@ -315,11 +322,9 @@ async function mergeAndDownload() {
 document.querySelectorAll("[data-language]").forEach((button) => {
   button.addEventListener("click", () => setLanguage(button.dataset.language));
 });
-[elements.chooseFiles, elements.addMore].forEach((button) => {
-  button.addEventListener("click", (event) => {
-    event.stopPropagation();
-    elements.fileInput.click();
-  });
+elements.chooseFiles.addEventListener("click", (event) => {
+  event.stopPropagation();
+  elements.fileInput.click();
 });
 elements.fileInput.addEventListener("change", () => addFiles(elements.fileInput.files));
 ["dragenter", "dragover"].forEach((name) => {
@@ -358,6 +363,11 @@ elements.fileList.addEventListener("dragstart", (event) => {
 });
 elements.fileList.addEventListener("dragover", (event) => {
   event.preventDefault();
+  if (Array.from(event.dataTransfer.types ?? []).includes("Files")) {
+    event.dataTransfer.dropEffect = "copy";
+    elements.dropZone.classList.add("is-over");
+    return;
+  }
   event.dataTransfer.dropEffect = "move";
   const row = event.target.closest("[data-id]");
   elements.fileList.querySelectorAll(".is-target").forEach((node) => node.classList.remove("is-target"));
@@ -365,6 +375,11 @@ elements.fileList.addEventListener("dragover", (event) => {
 });
 elements.fileList.addEventListener("drop", (event) => {
   event.preventDefault();
+  elements.dropZone.classList.remove("is-over");
+  if (event.dataTransfer.files?.length) {
+    void addFiles(event.dataTransfer.files);
+    return;
+  }
   const target = event.target.closest("[data-id]");
   const sourceIndex = items.findIndex((item) => item.id === draggedId);
   const targetIndex = items.findIndex((item) => item.id === target?.dataset.id);
@@ -373,6 +388,7 @@ elements.fileList.addEventListener("drop", (event) => {
 });
 elements.fileList.addEventListener("dragend", () => {
   draggedId = null;
+  elements.dropZone.classList.remove("is-over");
   render();
 });
 

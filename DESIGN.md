@@ -89,6 +89,9 @@ components:
 
 ## Overview
 
+The local-only guarantees below apply to PDF Join. See [PDF Sign](README.md#pdf-sign) for the separate signing workflow, optional server, and retention limits.
+
+
 **Creative North Star: "The Honest Workbench"**
 
 PDF Tools is a quiet, sharply organized suite of focused browser utilities. The first tool is PDF Join, with future tools exposed through a restrained tab bar. It borrows the restrained precision of `tax-calcs`, the local-first confidence of `zp-forms`, and the cool neutral palette of `kg-3dpm`.

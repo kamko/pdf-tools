@@ -13,6 +13,7 @@ const copy = {
   sk: {
     documentTitle: "PDF Tools – súkromné PDF nástroje",
     description: "Súkromné PDF nástroje priamo v prehliadači. Súbory nikdy neopustia vaše zariadenie.",
+    signTab: "Podpísať PDF",
     joinTab: "Spojiť PDF",
     splitTab: "Rozdeliť PDF",
     compressTab: "Komprimovať PDF",
@@ -75,6 +76,7 @@ const copy = {
   en: {
     documentTitle: "PDF Tools – private browser PDF tools",
     description: "Private PDF tools that run directly in your browser. Files never leave your device.",
+    signTab: "Sign PDF",
     joinTab: "Join PDF",
     splitTab: "Split PDF",
     compressTab: "Compress PDF",

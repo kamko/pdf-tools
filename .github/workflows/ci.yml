@@ -1,0 +1,25 @@
+name: PDF Tools
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Run tests and build server image
+        run: docker build -t pdf-tools:test .
+      - name: Smoke test hosted sign and offline join
+        run: |
+          export OWNER_KEY="$(openssl rand -hex 32)"
+          docker run -d --name pdf-test -e OWNER_KEY -p 127.0.0.1:8080:8080 pdf-tools:test
+          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8080/sign.html | grep -q 'data-server="true"'
+          curl -fsS http://127.0.0.1:8080/ | grep -q "connect-src 'none'"
+          curl -fsS -H "Authorization: Bearer $OWNER_KEY" http://127.0.0.1:8080/api/owner | grep -Fx '[]'
+          docker stop pdf-test

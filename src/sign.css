@@ -1,0 +1,217 @@
+a.tool-tab {
+  cursor: pointer;
+  text-decoration: none;
+}
+#sign {
+  padding-bottom: 60px;
+  overflow-wrap: anywhere;
+}
+#sign h1 {
+  font-size: clamp(1.7rem, 4vw, 2.65rem);
+  letter-spacing: -0.04em;
+  margin: 28px 0 4px;
+  line-height: 1.15;
+}
+#sign #days {
+  width: 78px;
+  margin: 0;
+}
+#sign aside hr {
+  margin: 12px 0;
+}
+#sign aside p {
+  margin-bottom: 8px;
+}
+#sign #size {
+  min-height: 26px;
+}
+#sign h2 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+#sign p {
+  color: var(--muted);
+  margin: 6px 0 16px;
+}
+#sign section,
+dialog {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: var(--ink);
+  padding: 24px;
+}
+#work,
+#start {
+  box-shadow: var(--shadow);
+}
+#drop {
+  min-height: 240px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 18px;
+  border: 2px dashed var(--line-strong);
+  border-radius: 13px;
+  cursor: pointer;
+  text-align: center;
+}
+#sign button,
+#sign input,
+#download {
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  min-height: 44px;
+  background: white;
+  padding: 8px 12px;
+  width: 100%;
+  margin-top: 8px;
+  font-size: 0.88rem;
+  font-weight: 650;
+  cursor: pointer;
+  color: var(--ink);
+}
+#sign button:hover,
+#drop:hover {
+  background: var(--accent-soft);
+}
+#sign button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+#sign .primary,
+#sign .primary:hover,
+#download {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+#sign a:not(.tool-tab) {
+  display: inline-block;
+  text-align: center;
+  margin-top: 16px;
+  font-weight: 650;
+}
+#sign #work {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  padding: 0;
+  overflow: hidden;
+}
+#viewer {
+  padding: 10px 24px 24px;
+  background: var(--surface-muted);
+}
+#sheet {
+  position: relative;
+  margin: 10px auto 0;
+  max-width: 660px;
+}
+#pdf,
+#pad {
+  display: block;
+  width: 100%;
+  background: white;
+}
+#pdf {
+  box-shadow: 0 2px 8px #17204222;
+}
+#sign #box {
+  position: absolute;
+  background: oklch(90% 0.045 276/0.65);
+  border: 2px dashed var(--accent);
+  color: var(--accent);
+  touch-action: none;
+  cursor: move;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  font-size: clamp(0.65rem, 2vw, 0.95rem);
+}
+#box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+#pad {
+  border: 1px dashed var(--line-strong);
+  border-radius: 10px;
+  touch-action: none;
+  margin-top: 12px;
+  cursor: crosshair;
+}
+#sign aside {
+  padding: 24px;
+  min-width: 0;
+}
+#sign aside p,
+#sign label {
+  font-size: 0.875rem;
+}
+#sign hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 16px 0;
+}
+#sign input[type="range"] {
+  accent-color: var(--accent);
+  padding: 0;
+  margin: 0;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#sign .row button {
+  width: auto;
+  margin: 4px 0;
+}
+#sign #history {
+  margin-top: 24px;
+}
+#list .row {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+  margin-top: 10px;
+}
+#qr {
+  display: block;
+  width: min(100%, 240px);
+  margin: auto;
+}
+#sign #status {
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: 18px;
+}
+dialog {
+  max-width: min(400px, 95vw);
+}
+dialog::backdrop {
+  background: #12193866;
+}
+#sign #work.mobile {
+  display: block;
+  max-width: 520px;
+  margin: auto;
+}
+@media (max-width: 760px) {
+  #sign #work {
+    display: block;
+  }
+  #viewer {
+    padding: 6px 10px 12px;
+  }
+  #sign aside,
+  #sign section {
+    padding: 16px;
+  }
+  #sign h1 {
+    margin-top: 18px;
+  }
+}

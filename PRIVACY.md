@@ -1,6 +1,9 @@
 # Privacy
 
-PDF Tools processes documents entirely inside the browser tab.
+The local-only guarantees below apply to PDF Join. See [PDF Sign](README.md#pdf-sign) for the separate signing workflow, optional server, and retention limits.
+
+
+PDF Join processes documents entirely inside the browser tab.
 
 - No PDF is uploaded to a server.
 - There is no application backend or API.

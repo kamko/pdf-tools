@@ -1,0 +1,8 @@
+*
+!package*.json
+!index.html
+!sign.html
+!vite.config.js
+!server.js
+!src/
+!tests/

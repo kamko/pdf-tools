@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; font-src 'self' data:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="data:," />
+    <title>PDF Tools | Sign</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./"><span class="brand-mark">PDF</span> Tools</a>
+      <div class="language-switch">
+        <button id="sk">SK</button><button id="en">EN</button>
+      </div>
+    </header>
+    <main id="sign">
+      <nav class="tool-tabs" id="tabs">
+        <a class="tool-tab" href="./">Spojiť PDF|Join PDF</a
+        ><span class="tool-tab is-active">Podpísať PDF|Sign PDF</span>
+      </nav>
+      <h1 id="title">Podpísať PDF|Sign PDF</h1>
+      <p id="info">
+        Podpíšte dokument sami alebo požiadajte o podpis cez odkaz.|Sign a
+        document yourself or request a signature via a link.
+      </p>
+      <section id="start" hidden>
+        <label id="drop"
+          ><strong
+            >Vyberte PDF alebo ho presuňte sem|Choose a PDF or drop it
+            here</strong
+          ><input id="file" type="file" accept="application/pdf"
+        /></label>
+      </section>
+      <section id="work" hidden>
+        <div id="viewer">
+          <div class="row">
+            <button id="prev" aria-label="Previous">←</button><b id="page"></b
+            ><button id="next" aria-label="Next">→</button>
+          </div>
+          <div id="sheet">
+            <canvas id="pdf"></canvas
+            ><button id="box">
+              <span>Podpis|Signature</span><img hidden alt="" />
+            </button>
+          </div>
+        </div>
+        <aside>
+          <div id="position">
+            <h2>Miesto podpisu|Signature placement</h2>
+            <p>
+              Kliknite na stranu alebo presuňte rámček. Polohu upravíte aj
+              šípkami.|Click the page or drag the box. Arrow keys also move it.
+            </p>
+            <label
+              >Šírka podpisu|Signature width<input
+                type="range"
+                id="size"
+                min="10"
+                max="65"
+                value="30"
+            /></label>
+          </div>
+          <div id="modes">
+            <hr />
+            <h2>Offline sign</h2>
+            <p>
+              PDF sa uloží na váš server. Po odoslaní odkazu môžete počítač
+              vypnúť.|The PDF is saved on your server. Once you share the link,
+              you can turn off your computer.
+            </p>
+            <label class="row"
+              >Platnosť v dňoch|Valid for days<input
+                id="days"
+                type="number"
+                min="1"
+                max="30"
+                value="7"
+                required
+            /></label>
+            <button class="primary" id="request">
+              Vytvoriť odkaz na podpis|Create signing link
+            </button>
+            <hr />
+            <h2>Online sign</h2>
+            <p>
+              Nechajte PDF otvorené na počítači. Cez QR kód prenesiete iba
+              podpis.|Keep the PDF open here. Scan the QR code to transfer only
+              your signature.
+            </p>
+            <button id="phone">Podpísať mobilom|Sign on phone</button>
+            <hr />
+          </div>
+          <div id="ink">
+            <h2 id="inktitle">Môj podpis|My signature</h2>
+            <canvas id="pad" width="900" height="360"></canvas>
+            <div class="row">
+              <button id="clear">Vymazať|Clear</button
+              ><button id="png">Nahrať PNG|Choose PNG</button
+              ><input id="image" type="file" accept="image/png" hidden />
+            </div>
+            <button id="finish" disabled>Stiahnuť PDF|Download PDF</button>
+          </div>
+          <div id="share" hidden>
+            <h2 id="mode"></h2>
+            <p id="hint"></p>
+            <img id="qr" alt="QR" /><input
+              readonly
+              id="url"
+              aria-label="URL"
+            /><button id="copy" class="primary">
+              Kopírovať odkaz|Copy link
+            </button>
+            <p id="expiry"></p>
+            <button id="cancel">Zrušiť odkaz|Revoke link</button>
+          </div>
+          <a id="reset" href="./sign.html">Ďalší dokument|New document</a>
+        </aside>
+      </section>
+      <p id="status" role="status"></p>
+      <a id="download" hidden>Stiahnuť podpísané PDF|Download signed PDF</a>
+      <section id="history" hidden>
+        <div class="row">
+          <h2>Žiadosti o podpis|Signature requests</h2>
+          <button id="refresh">Načítať|Load requests</button>
+        </div>
+        <div id="list"></div>
+      </section>
+      <dialog id="auth">
+        <h2>Prístup k serveru|Server access</h2>
+        <label
+          >Kľúč vlastníka|Owner key<input id="key" type="password"
+        /></label>
+        <p>
+          Kľúč zostane iba v pamäti tejto stránky.|The key stays in this page’s
+          memory only.
+        </p>
+        <button class="primary" id="unlock">Pokračovať|Continue</button
+        ><button id="back">Späť|Back</button>
+      </dialog>
+    </main>
+    <script type="module" src="./src/sign.js"></script>
+  </body>
+</html>

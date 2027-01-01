@@ -19,7 +19,7 @@ jobs:
         run: |
           export OWNER_KEY="$(openssl rand -hex 32)"
           docker run -d --name pdf-test -e OWNER_KEY -p 127.0.0.1:8080:8080 pdf-tools:test
-          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8080/sign.html | grep -q 'data-server="true"'
+          trap 'docker logs pdf-test; docker stop pdf-test' EXIT
+          curl --retry 10 --retry-all-errors --retry-delay 1 -fsS http://127.0.0.1:8080/sign.html | grep -q 'data-server="true"'
           curl -fsS http://127.0.0.1:8080/ | grep -q "connect-src 'none'"
           curl -fsS -H "Authorization: Bearer $OWNER_KEY" http://127.0.0.1:8080/api/owner | grep -Fx '[]'
-          docker stop pdf-test
